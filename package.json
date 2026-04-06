@@ -1,0 +1,30 @@
+{
+  "name": "ergo-node-cli",
+  "version": "0.1.0",
+  "description": "CLI for managing Ergo node profiles, lifecycle, upgrades, status checks, and a live dashboard.",
+  "type": "module",
+  "bin": {
+    "ergo-node": "./src/index.js"
+  },
+  "main": "./src/index.js",
+  "scripts": {
+    "start": "node ./src/index.js",
+    "check": "node --check ./src/index.js && node --check ./src/storage.js && node --check ./src/ergo.js && node --check ./src/dashboard.js"
+  },
+  "keywords": [
+    "ergo",
+    "node",
+    "cli",
+    "crypto"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "blakejs": "^1.2.1",
+    "blessed": "^0.1.81",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "inquirer": "^12.11.1",
+    "semver": "^7.7.4"
+  }
+}
